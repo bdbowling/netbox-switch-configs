@@ -169,7 +169,7 @@ interface Ethernet5
    switchport
 !
 interface Ethernet6
-   description FOML
+   description 12.1.26
    no shutdown
    switchport
 !
