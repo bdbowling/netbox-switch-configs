@@ -218,7 +218,7 @@
      name HICKORY-DRIVE-MAINTENANCE
   
   vlan 2434
-     name HICKORY-DRIVE-2434
+     name HICKORY-DRIVE-GUEST
   
   vlan 2435
      name HICKORY-DRIVE-2435
@@ -427,7 +427,7 @@
   
   interface Ethernet1
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -441,7 +441,7 @@
   
   interface Ethernet10
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -455,7 +455,7 @@
   
   interface Ethernet11
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -469,7 +469,7 @@
   
   interface Ethernet12
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -483,7 +483,7 @@
   
   interface Ethernet13
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -497,7 +497,7 @@
   
   interface Ethernet14
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -511,7 +511,7 @@
   
   interface Ethernet15
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -525,7 +525,7 @@
   
   interface Ethernet16
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -539,7 +539,7 @@
   
   interface Ethernet17
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -553,7 +553,7 @@
   
   interface Ethernet18
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -567,7 +567,7 @@
   
   interface Ethernet19
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -581,7 +581,7 @@
   
   interface Ethernet2
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -595,7 +595,7 @@
   
   interface Ethernet20
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -609,7 +609,7 @@
   
   interface Ethernet21
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -623,7 +623,7 @@
   
   interface Ethernet22
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -637,7 +637,7 @@
   
   interface Ethernet23
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -651,7 +651,7 @@
   
   interface Ethernet24
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -693,7 +693,7 @@
   
   interface Ethernet27
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -721,7 +721,7 @@
   
   interface Ethernet29
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -749,7 +749,7 @@
   
   interface Ethernet30
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -763,7 +763,7 @@
   
   interface Ethernet31
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -777,7 +777,7 @@
   
   interface Ethernet32
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -791,7 +791,7 @@
   
   interface Ethernet33
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -805,7 +805,7 @@
   
   interface Ethernet34
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -819,7 +819,7 @@
   
   interface Ethernet35
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -833,7 +833,7 @@
   
   interface Ethernet36
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -847,7 +847,7 @@
   
   interface Ethernet37
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -861,7 +861,7 @@
   
   interface Ethernet38
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -875,7 +875,7 @@
   
   interface Ethernet39
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -903,7 +903,7 @@
   
   interface Ethernet40
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -917,7 +917,7 @@
   
   interface Ethernet41
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -931,7 +931,7 @@
   
   interface Ethernet42
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -945,7 +945,7 @@
   
   interface Ethernet43
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -959,7 +959,7 @@
   
   interface Ethernet44
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -973,7 +973,7 @@
   
   interface Ethernet45
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -987,7 +987,7 @@
   
   interface Ethernet46
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -1043,7 +1043,7 @@
   
   interface Ethernet5
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -1097,7 +1097,7 @@
   
   interface Ethernet6
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -1111,7 +1111,7 @@
   
   interface Ethernet7
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -1125,7 +1125,7 @@
   
   interface Ethernet8
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -1139,7 +1139,7 @@
   
   interface Ethernet9
   
-     description RESERVED
+     description RESERVED-AUTOCON6
   
   
      no shutdown
@@ -1881,7 +1881,7 @@
   
   interface Vlan2434
   
-     description HICKORY-DRIVE-2434
+     description HICKORY-DRIVE-GUEST
   
   
      no shutdown
