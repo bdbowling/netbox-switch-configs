@@ -427,7 +427,7 @@
   
   interface Ethernet1
   
-     description RESERVED-AUTOCON6
+     description STRYKER
   
   
      no shutdown
@@ -581,7 +581,7 @@
   
   interface Ethernet2
   
-     description RESERVED-AUTOCON6
+     description STRYKER
   
   
      no shutdown
@@ -735,7 +735,7 @@
   
   interface Ethernet3
   
-     description RESERVED-AUTOCON6
+     description STRYKER
   
   
      no shutdown
